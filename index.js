@@ -1,7 +1,12 @@
 const express = require('express')
 const app = express();
-app.get('/', (req, res) => {
-    res.send('hola mundo')
-});
+require('dotenv').config();
 
-app.listen(3000)
+app.get('/', (req, res) => {
+    res.send('hola mundo');
+});
+const PORT = process.env.PORT;
+
+app.listen(PORT, () => {
+    console.log('escucha desde el puerto ${PORT}')
+});
