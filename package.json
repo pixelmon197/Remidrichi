@@ -4,7 +4,7 @@
   "description": "proyecto grupo 94",
   "license": "ISC",
   "author": "Axel arzate",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "dev": "nodemon index.js",
@@ -15,6 +15,7 @@
     "nodemon": "^3.1.14"
   },
   "dependencies": {
-    "dotenv": "^17.4.2"
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
   }
 }
